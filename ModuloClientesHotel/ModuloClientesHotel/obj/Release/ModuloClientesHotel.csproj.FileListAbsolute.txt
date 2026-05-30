@@ -1,0 +1,10 @@
+C:\ModuloClientesHotel\ModuloClientesHotel\bin\Release\ModuloClientesHotel.exe.config
+C:\ModuloClientesHotel\ModuloClientesHotel\bin\Release\ModuloClientesHotel.exe
+C:\ModuloClientesHotel\ModuloClientesHotel\bin\Release\ModuloClientesHotel.pdb
+C:\ModuloClientesHotel\ModuloClientesHotel\obj\Release\ModuloClientesHotel.csproj.AssemblyReference.cache
+C:\ModuloClientesHotel\ModuloClientesHotel\obj\Release\ModuloClientesHotel.Form1.resources
+C:\ModuloClientesHotel\ModuloClientesHotel\obj\Release\ModuloClientesHotel.Properties.Resources.resources
+C:\ModuloClientesHotel\ModuloClientesHotel\obj\Release\ModuloClientesHotel.csproj.GenerateResource.cache
+C:\ModuloClientesHotel\ModuloClientesHotel\obj\Release\ModuloClientesHotel.csproj.CoreCompileInputs.cache
+C:\ModuloClientesHotel\ModuloClientesHotel\obj\Release\ModuloClientesHotel.exe
+C:\ModuloClientesHotel\ModuloClientesHotel\obj\Release\ModuloClientesHotel.pdb

@@ -1,0 +1,631 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\HOTEL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|c:\\users\\hp\\source\\repos\\hotel\\hotel\\capapresentacion\\frmhabitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmhabitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\frmhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\frmhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|c:\\users\\hp\\source\\repos\\hotel\\hotel\\capapresentacion\\frmhabitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmhabitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|c:\\users\\hp\\source\\repos\\hotel\\hotel\\capadatos\\habitaciondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\habitaciondao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\frmpaisciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmpaisciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|c:\\users\\hp\\source\\repos\\hotel\\hotel\\capanegocio\\habitacioncn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capanegocio\\habitacioncn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|c:\\users\\hp\\source\\repos\\hotel\\hotel\\capanegocio\\hotelcn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capanegocio\\hotelcn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|c:\\users\\hp\\source\\repos\\hotel\\hotel\\capadatos\\habitacionhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\habitacionhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|c:\\users\\hp\\source\\repos\\hotel\\hotel\\capadatos\\habitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\habitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\hoteldao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\hoteldao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\frmapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\reportes\\frmreporteusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\reportes\\frmreporteusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\reportes\\frmreportereservaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\reportes\\frmreportereservaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\reportes\\frmreportehoteles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\reportes\\frmreportehoteles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\reportes\\frmreportedisponibilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\reportes\\frmreportedisponibilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\frmpaisciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmpaisciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\frmapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\frmapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\reportes\\frmreporteusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\reportes\\frmreporteusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\reportes\\frmreportereservaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\reportes\\frmreportereservaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\reportes\\frmreportehoteles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\reportes\\frmreportehoteles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capapresentacion\\reportes\\frmreportedisponibilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capapresentacion\\reportes\\frmreportedisponibilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capanegocio\\paisciudadcn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capanegocio\\paisciudadcn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capanegocio\\dashboardcn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capanegocio\\dashboardcn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capanegocio\\reportescn\\reporteusuarioscn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capanegocio\\reportescn\\reporteusuarioscn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capanegocio\\reportescn\\reportereservacionescn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capanegocio\\reportescn\\reportereservacionescn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capanegocio\\reportescn\\reportehotelescn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capanegocio\\reportescn\\reportehotelescn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capanegocio\\reportescn\\reportedisponibilidadcn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capanegocio\\reportescn\\reportedisponibilidadcn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\paisciudaddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\paisciudaddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\dashboarddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\dashboarddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\apidao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\apidao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\reportesdao\\reporteusuariosdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\reportesdao\\reporteusuariosdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\reportesdao\\reportereservacionesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\reportesdao\\reportereservacionesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\reportesdao\\reportehotelesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\reportesdao\\reportehotelesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\reportesdao\\reportedisponibilidaddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\reportesdao\\reportedisponibilidaddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|C:\\Users\\HP\\source\\repos\\HOTEL\\hotel\\capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4067094-C429-4DE2-B1B3-A01774E6EF8C}|HOTEL\\HOTEL.csproj|solutionrelative:hotel\\capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmHotel.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmHotel.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmHotel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmHotel.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmHotel.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:26:27.036Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmHabitacion.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmHabitacion.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmHabitacion.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmHabitacion.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmHabitacion.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAwBcBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T21:22:38.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmHabitacion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmHabitacion.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmHabitacion.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmHabitacion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmHabitacion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:46:39.837Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmHotel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmHotel.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmHotel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmHotel.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmHotel.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAASwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T22:52:06.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HabitacionDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\HabitacionDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\HabitacionDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\HabitacionDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\HabitacionDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:44:09.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FrmReporteUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteUsuarios.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteUsuarios.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteUsuarios.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteUsuarios.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAiwKUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T23:20:49.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmPaisCiudad.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmPaisCiudad.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmPaisCiudad.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmPaisCiudad.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmPaisCiudad.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:25:58.599Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HabitacionCN.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\HabitacionCN.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaNegocio\\HabitacionCN.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\HabitacionCN.cs",
+              "RelativeToolTip": "HOTEL\\CapaNegocio\\HabitacionCN.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:45:14.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HotelCN.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\HotelCN.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaNegocio\\HotelCN.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\HotelCN.cs",
+              "RelativeToolTip": "HOTEL\\CapaNegocio\\HotelCN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:25:16.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HabitacionHash.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\HabitacionHash.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\HabitacionHash.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\HabitacionHash.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\HabitacionHash.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:44:38.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Habitacion.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\Habitacion.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\Habitacion.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\Habitacion.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\Habitacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:44:51.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HotelDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\HotelDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\HotelDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\HotelDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\HotelDAO.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwLQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:24:27.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmDashboard.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmDashboard.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmDashboard.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:57:15.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmAPI.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmAPI.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmAPI.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmAPI.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmAPI.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T01:27:09.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmReporteUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteUsuarios.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteUsuarios.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:57:44.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmReporteReservaciones.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteReservaciones.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteReservaciones.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteReservaciones.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteReservaciones.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:58:20.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmReporteHoteles.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteHoteles.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteHoteles.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteHoteles.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteHoteles.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:58:00.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmReporteDisponibilidad.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteDisponibilidad.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteDisponibilidad.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteDisponibilidad.cs [Dise\u00F1o]",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteDisponibilidad.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T00:33:25.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmPaisCiudad.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmPaisCiudad.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmPaisCiudad.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmPaisCiudad.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmPaisCiudad.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAADwv6oAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:44:16.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmDashboard.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmDashboard.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwFUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T01:04:52.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmAPI.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmAPI.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\FrmAPI.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\FrmAPI.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\FrmAPI.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAG0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T01:30:49.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmReporteReservaciones.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteReservaciones.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteReservaciones.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteReservaciones.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteReservaciones.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAADwv4cAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:28:45.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmReporteHoteles.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteHoteles.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteHoteles.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteHoteles.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteHoteles.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAiwLsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:48:22.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmReporteDisponibilidad.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteDisponibilidad.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteDisponibilidad.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaPresentacion\\Reportes\\FrmReporteDisponibilidad.cs",
+              "RelativeToolTip": "HOTEL\\CapaPresentacion\\Reportes\\FrmReporteDisponibilidad.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAkwKsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T01:18:30.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PaisCiudadCN.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\PaisCiudadCN.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaNegocio\\PaisCiudadCN.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\PaisCiudadCN.cs",
+              "RelativeToolTip": "HOTEL\\CapaNegocio\\PaisCiudadCN.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:25:00.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ReporteUsuariosCN.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\ReportesCN\\ReporteUsuariosCN.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaNegocio\\ReportesCN\\ReporteUsuariosCN.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\ReportesCN\\ReporteUsuariosCN.cs",
+              "RelativeToolTip": "HOTEL\\CapaNegocio\\ReportesCN\\ReporteUsuariosCN.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowC0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:56:26.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DashboardCN.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\DashboardCN.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaNegocio\\DashboardCN.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\DashboardCN.cs",
+              "RelativeToolTip": "HOTEL\\CapaNegocio\\DashboardCN.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwDUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:55:25.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ReporteReservacionesCN.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\ReportesCN\\ReporteReservacionesCN.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaNegocio\\ReportesCN\\ReporteReservacionesCN.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\ReportesCN\\ReporteReservacionesCN.cs",
+              "RelativeToolTip": "HOTEL\\CapaNegocio\\ReportesCN\\ReporteReservacionesCN.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:56:56.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReporteHotelesCN.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\ReportesCN\\ReporteHotelesCN.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaNegocio\\ReportesCN\\ReporteHotelesCN.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\ReportesCN\\ReporteHotelesCN.cs",
+              "RelativeToolTip": "HOTEL\\CapaNegocio\\ReportesCN\\ReporteHotelesCN.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:56:39.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReporteDisponibilidadCN.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\ReportesCN\\ReporteDisponibilidadCN.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaNegocio\\ReportesCN\\ReporteDisponibilidadCN.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaNegocio\\ReportesCN\\ReporteDisponibilidadCN.cs",
+              "RelativeToolTip": "HOTEL\\CapaNegocio\\ReportesCN\\ReporteDisponibilidadCN.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T00:32:53.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PaisCiudadDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\PaisCiudadDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\PaisCiudadDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\PaisCiudadDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\PaisCiudadDAO.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAwLcAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:24:03.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ApiDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ApiDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\ApiDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ApiDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\ApiDAO.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAwwKIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:47:41.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DashboardDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\DashboardDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\DashboardDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\DashboardDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\DashboardDAO.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAAwNMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:47:22.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ReporteUsuariosDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ReportesDAO\\ReporteUsuariosDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\ReportesDAO\\ReporteUsuariosDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ReportesDAO\\ReporteUsuariosDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\ReportesDAO\\ReporteUsuariosDAO.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAcwIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:39:38.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ReporteReservacionesDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ReportesDAO\\ReporteReservacionesDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\ReportesDAO\\ReporteReservacionesDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ReportesDAO\\ReporteReservacionesDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\ReportesDAO\\ReporteReservacionesDAO.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAIwGkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:42:17.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReporteHotelesDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ReportesDAO\\ReporteHotelesDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\ReportesDAO\\ReporteHotelesDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ReportesDAO\\ReporteHotelesDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\ReportesDAO\\ReporteHotelesDAO.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAuwMkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:40:19.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ReporteDisponibilidadDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ReportesDAO\\ReporteDisponibilidadDAO.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\ReportesDAO\\ReporteDisponibilidadDAO.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\ReportesDAO\\ReporteDisponibilidadDAO.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\ReportesDAO\\ReporteDisponibilidadDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T00:32:27.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\Conexion.cs",
+              "RelativeDocumentMoniker": "HOTEL\\CapaDatos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\HOTEL\\HOTEL\\CapaDatos\\Conexion.cs",
+              "RelativeToolTip": "HOTEL\\CapaDatos\\Conexion.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T22:07:32.123Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
